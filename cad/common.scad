@@ -13,8 +13,9 @@ bolt_r           = drum_r - rail_head_depth / 2;           // cap screw circle
 // Tangential gap between rail stems at radius r (rails diverge radially)
 gap_at = function(r) r * 2 * sin(cell_angle / 2) - rail_thickness;
 
-// T-head arm length: narrows outer opening to slot_width (< head_diameter)
-lip_arm = gap_at(drum_r) - slot_width;
+// T-head arm length: adjacent lips from both sides narrow the opening to
+// slot_width (< head_diameter), so each rail carries half the closure.
+lip_arm = (gap_at(drum_r) - slot_width) / 2;
 t_head_w = rail_thickness + 2 * lip_arm;
 
 // Rail cross-section in the XY plane. Origin at stem inner end on centerline;
