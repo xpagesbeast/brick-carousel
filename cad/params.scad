@@ -1,0 +1,45 @@
+// GENERATED FILE — DO NOT EDIT.
+// Source of truth: params.json. Regenerate with: python3 cad/gen_params.py
+
+columns = 12;
+levels = 6;
+head_diameter = 10.0;
+head_height = 9.0;
+cell_depth = 14.0;
+slot_width = 8.0;
+rail_thickness = 3.0;
+rail_key_depth = 2.5;
+rail_head_depth = 3.0;
+rail_chamfer = 0.5;
+core_wall = 2.4;
+pitch_radius = 34.0;
+platform_thickness = 10.0;
+rim_flange_width = 3.2;
+belt_groove_depth = 1.5;
+belt_groove_width = 6.0;
+flag_slot_width = 4.0;
+flag_slot_depth = 3.0;
+cap_thickness = 9.0;
+cap_key_depth = 2.5;
+cap_clearance = 4.0;
+cap_nut_recess_d = 16.0;
+cap_nut_recess_depth = 3.0;
+base_thickness = 8.0;
+base_margin = 14.0;
+base_boss_diameter = 20.0;
+base_boss_height = 5.0;
+spindle_socket_depth = 10.0;
+spindle_diameter = 8.0;
+spindle_clearance = 0.4;
+bearing_od = 22.2;
+bearing_height = 7.0;
+screw_hole_d = 3.2;
+motor_pad_size = 46.0;
+motor_pad_height = 4.0;
+motor_hole_spacing = 31.0;
+motor_center_d = 23.0;
+sensor_post_w = 10.0;
+sensor_post_h = 12.0;
+sensor_hole_d = 2.5;
+tolerance = 0.2;
+fn = 96;

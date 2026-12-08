@@ -38,3 +38,4 @@ out/
 
 ### dev-harness ###
 .dev-harness/
+stl/
